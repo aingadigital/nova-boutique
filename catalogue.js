@@ -1,0 +1,24 @@
+// PRODUITS FICTIFS : remplacez photos, désignations, prix et variantes pour chaque client.
+// Les images de démonstration sont chargées via Unsplash et nécessitent Internet.
+window.NOVA_PRODUCTS = [
+{id:1,name:'Chemise Linen',category:'Vêtements',price:89000,image:'https://images.unsplash.com/photo-1598032895397-b9472444bf93?w=750&q=80',tag:'Nouveau',sizes:['S','M','L','XL'],description:'Une chemise décontractée au tombé élégant, pour un style sans effort.'},
+{id:2,name:'Sac City Chic',category:'Accessoires',price:125000,image:'https://images.unsplash.com/photo-1547949003-9792a18a2601?w=750&q=80',tag:'Populaire',sizes:['Unique'],description:'Une silhouette pratique, chic et minimaliste.'},
+{id:3,name:'Veste Urban',category:'Vêtements',price:175000,image:'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=750&q=80',tag:'',sizes:['S','M','L'],description:'La pièce forte du vestiaire urbain.'},
+{id:4,name:'Lunettes Soleil',category:'Accessoires',price:55000,image:'https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=750&q=80',tag:'',sizes:['Unique'],description:'Une touche intemporelle pour finaliser une tenue.'},
+{id:5,name:'Sneakers Classic',category:'Chaussures',price:159000,image:'https://images.unsplash.com/photo-1549298916-b41d501d3772?w=750&q=80',tag:'Coup de cœur',sizes:['38','39','40','41','42','43'],description:'Un confort quotidien dans une ligne moderne.'},
+{id:6,name:'Montre Minimal',category:'Accessoires',price:99000,image:'https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=750&q=80',tag:'',sizes:['Unique'],description:'Un essentiel discret qui accompagne tous les looks.'},
+{id:7,name:'T-shirt Essential',category:'Vêtements',price:49000,image:'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=750&q=80',tag:'',sizes:['S','M','L','XL'],description:'La base simple et confortable du dressing.'},
+{id:8,name:'Sac à dos Daily',category:'Accessoires',price:119000,image:'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=750&q=80',tag:'',sizes:['Unique'],description:'Le compagnon idéal pour les déplacements.'},
+{id:9,name:'Robe Élégance',category:'Vêtements',price:139000,image:'https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=750&q=80',tag:'Nouveau',sizes:['S','M','L'],description:'Une coupe habillée pour les occasions spéciales.'},
+{id:10,name:'Baskets Everyday',category:'Chaussures',price:145000,image:'https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=750&q=80',tag:'',sizes:['38','39','40','41','42'],description:'Un look casual polyvalent.'},
+{id:11,name:'Sac Classique',category:'Accessoires',price:149000,image:'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=750&q=80',tag:'',sizes:['Unique'],description:'Épure et élégance, tous les jours.'},
+{id:12,name:'Chemise Casual',category:'Vêtements',price:79000,image:'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=750&q=80',tag:'',sizes:['S','M','L','XL'],description:'Une chemise facile à assortir.'},
+{id:13,name:'Escarpins Soirée',category:'Chaussures',price:169000,image:'https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=750&q=80',tag:'',sizes:['36','37','38','39','40'],description:'Une silhouette raffinée pour les moments importants.'},
+{id:14,name:'Jean Denim',category:'Vêtements',price:99000,image:'https://images.unsplash.com/photo-1542272604-787c3835535d?w=750&q=80',tag:'',sizes:['S','M','L','XL'],description:'La coupe denim qui traverse les saisons.'},
+{id:15,name:'Casquette Street',category:'Accessoires',price:39000,image:'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=750&q=80',tag:'',sizes:['Unique'],description:'Un détail moderne à porter sans hésitation.'},
+{id:16,name:'Bottines City',category:'Chaussures',price:189000,image:'https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=750&q=80',tag:'',sizes:['38','39','40','41','42'],description:'Des bottines pratiques au caractère affirmé.'},
+{id:17,name:'Pull Confort',category:'Vêtements',price:109000,image:'https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=750&q=80',tag:'',sizes:['S','M','L'],description:'Une maille douce pour les journées fraîches.'},
+{id:18,name:'Sac Weekend',category:'Accessoires',price:155000,image:'https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=750&q=80',tag:'',sizes:['Unique'],description:'Emportez l’essentiel avec style.'},
+{id:19,name:'Sneakers Mono',category:'Chaussures',price:165000,image:'https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=750&q=80',tag:'',sizes:['38','39','40','41','42'],description:'Des lignes épurées et une présence contemporaine.'},
+{id:20,name:'T-shirt Iconic',category:'Vêtements',price:59000,image:'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=750&q=80',tag:'',sizes:['S','M','L','XL'],description:'La pièce quotidienne, revisitée avec soin.'}
+];

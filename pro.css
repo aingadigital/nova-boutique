@@ -1,0 +1,37 @@
+/* NOVA Boutique – finition professionnelle (chargé après le style de base) */
+:root{--gold:#b28b5b;--gold-d:#96723f;--ink:#24231f}
+body>div:first-child{background:linear-gradient(90deg,#1a1917,#3b2f21,#1a1917)}
+header.sticky{box-shadow:0 8px 28px -20px rgba(0,0,0,.5)}
+#openCart,#favoritesToggle{transition:border-color .2s,transform .2s,background .2s}
+#openCart:hover,#favoritesToggle:hover{border-color:var(--gold);transform:translateY(-1px)}
+/* Boutons principaux */
+.btn-dark,#checkout,#contactBtn{border-radius:999px;letter-spacing:.02em;box-shadow:0 10px 24px -10px rgba(36,35,31,.6);transition:transform .25s,box-shadow .25s,background .25s}
+.btn-dark:hover{background:linear-gradient(135deg,#3d3a32,#24231f);transform:translateY(-2px);box-shadow:0 16px 30px -12px rgba(36,35,31,.65)}
+.btn-dark:active{transform:scale(.98)}
+#checkout,#contactBtn{background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;box-shadow:0 12px 28px -12px rgba(18,140,126,.9)}
+#checkout:hover,#contactBtn:hover{background:linear-gradient(135deg,#2be077,#0f7a6c);transform:translateY(-2px)}
+#checkout:disabled{opacity:.55;transform:none}
+.hero a.inline-block{border-radius:999px;padding:1rem 2.3rem;box-shadow:0 14px 30px -14px rgba(0,0,0,.7);transition:transform .25s,background .25s,color .25s}
+.hero a.inline-block:hover{background:var(--gold);color:#fff;transform:translateY(-2px)}
+/* Produits */
+.product-card .product-visual{border-radius:16px;box-shadow:0 8px 26px -16px rgba(0,0,0,.4);transition:box-shadow .35s}
+.product-card:hover .product-visual{box-shadow:0 22px 38px -18px rgba(0,0,0,.5)}
+.product-card .border-stone-900{border-radius:999px;border-color:#d8d0c4;background:#fff;transition:all .25s}
+.product-card .border-stone-900:hover{background:var(--gold);border-color:var(--gold);color:#fff;transform:translateY(-1px)}
+.product-visual span.absolute{border-radius:999px;background:var(--ink);color:#fff}
+.product-heart{transition:transform .2s}.product-heart:hover{transform:scale(1.12)}
+.filter{border-radius:999px;font-weight:600;transition:all .2s}.filter:hover{transform:translateY(-1px)}
+#search,#sort{transition:box-shadow .2s,border-color .2s}
+.editorial-card{border-radius:18px}
+#catalogue .text-center h2:after{content:"";display:block;width:56px;height:2px;margin:16px auto 0;background:var(--gold)}
+.faq-item{transition:background .2s}.faq-item:hover{background:#faf7f2}
+/* Panier et fiche produit */
+#productModal>div{border-radius:20px;overflow:hidden}
+@media(min-width:640px){#cartPanel{border-radius:22px 0 0 22px}}
+/* Bouton WhatsApp flottant */
+#waFloat{position:fixed;right:18px;bottom:20px;z-index:35;width:58px;height:58px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;background:linear-gradient(135deg,#25d366,#128c7e);box-shadow:0 14px 30px -10px rgba(18,140,126,.9);transition:transform .25s}
+#waFloat:hover{transform:scale(1.08)}
+#waFloat svg{width:30px;height:30px;fill:#fff;position:relative}
+#waFloat:before{content:"";position:absolute;inset:0;border-radius:50%;animation:waPulse 2.4s ease-out infinite}
+@keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}100%{box-shadow:0 0 0 20px rgba(37,211,102,0)}}
+.credit a{color:var(--gold);font-weight:600}
